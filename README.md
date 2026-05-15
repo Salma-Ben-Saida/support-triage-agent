@@ -10,6 +10,7 @@ Classifies incoming tickets, retrieves relevant documentation via RAG, and decid
 ## Architecture
 
 ### Pipeline Overview
+```
 Input: Support Ticket (issue, subject, company)
 │
 ▼
@@ -38,6 +39,7 @@ Input: Support Ticket (issue, subject, company)
 │
 ▼
 Output: {status, response, product_area, request_type, justification}
+```
 ### LangGraph State Machine
 
 ```python
